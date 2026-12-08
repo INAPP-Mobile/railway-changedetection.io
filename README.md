@@ -15,6 +15,10 @@
   <img src="https://raw.githubusercontent.com/INAPP-Mobile/railway-changedetection.io/main/og-image.svg" alt="changedetection.io Deploy on Railway" width="600">
 </div>
 
+![changedetection.io screenshot](assets/screenshot.png)
+
+*Screenshot from the upstream changedetection.io project.*
+
 ---
 
 ## ✨ Features
